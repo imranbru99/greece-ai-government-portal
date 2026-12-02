@@ -1,0 +1,1155 @@
+{
+  "name": "Greece",
+  "slug": "greece",
+  "iso2": "GR",
+  "accent": "#0D5EAF",
+  "capital": "Athens",
+  "officialName": "Elliniki Dimokratia",
+  "tagline": "Athens and the peripheries, through Kyriakos Mitsotakis's second cabinet.",
+  "population": "About 10.4 million",
+  "departmentsOnline": 20,
+  "languages": [
+    "Greek"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "The second Mitsotakis cabinet, including climate crisis and digital governance.",
+    "Region, regional unit and municipality.",
+    "EFKA, the health ministry and the education ministry stay distinct."
+  ],
+  "priorityServices": [
+    "finance",
+    "foreign",
+    "defence",
+    "interior",
+    "education",
+    "health"
+  ],
+  "nationalFocus": "Keep EFKA and health separate, and keep maritime and insular policy off a generic transport desk.",
+  "geo": {
+    "levels": [
+      "Perifereia",
+      "Perifereiaki enotita",
+      "Dimos"
+    ],
+    "regions": [
+      {
+        "name": "Attica",
+        "districts": [
+          {
+            "name": "Central Athens",
+            "areas": [
+              "Athens",
+              "Galatsi"
+            ]
+          },
+          {
+            "name": "Piraeus",
+            "areas": [
+              "Piraeus",
+              "Perama"
+            ]
+          },
+          {
+            "name": "East Attica",
+            "areas": [
+              "Rafina",
+              "Marathon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Macedonia",
+        "districts": [
+          {
+            "name": "Thessaloniki",
+            "areas": [
+              "Thessaloniki",
+              "Kalamaria"
+            ]
+          },
+          {
+            "name": "Imathia",
+            "areas": [
+              "Veria",
+              "Naousa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Crete",
+        "districts": [
+          {
+            "name": "Heraklion",
+            "areas": [
+              "Heraklion",
+              "Archanes"
+            ]
+          },
+          {
+            "name": "Chania",
+            "areas": [
+              "Chania",
+              "Kissamos"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thessaly",
+        "districts": [
+          {
+            "name": "Larissa",
+            "areas": [
+              "Larissa",
+              "Tyrnavos"
+            ]
+          },
+          {
+            "name": "Magnesia",
+            "areas": [
+              "Volos",
+              "Skiathos"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Peloponnese",
+        "districts": [
+          {
+            "name": "Achaia",
+            "areas": [
+              "Patras",
+              "Aigio"
+            ]
+          },
+          {
+            "name": "Laconia",
+            "areas": [
+              "Sparta",
+              "Gytheio"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Epirus",
+        "districts": [
+          {
+            "name": "Ioannina",
+            "areas": [
+              "Ioannina",
+              "Metsovo"
+            ]
+          },
+          {
+            "name": "Thesprotia",
+            "areas": [
+              "Igoumenitsa",
+              "Paramythia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South Aegean",
+        "districts": [
+          {
+            "name": "Rhodes",
+            "areas": [
+              "Rhodes",
+              "Lindos"
+            ]
+          },
+          {
+            "name": "Cyclades",
+            "areas": [
+              "Ermoupoli",
+              "Mykonos"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state and the prime minister, leading a majority in the Hellenic Parliament, heads the government.",
+  "executive": "President Konstantinos Tasoulas is head of state and Prime Minister Kyriakos Mitsotakis leads his second cabinet. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Greece services for Prime Minister Kyriakos Mitsotakis: the health ministry, education, EFKA, and the maritime and insular ministry, across the thirteen regions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Second_cabinet_of_Kyriakos_Mitsotakis",
+    "https://www.government.gov.gr/"
+  ],
+  "ministries": [
+    {
+      "slug": "finance",
+      "name": "Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance)",
+      "description": "Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance) is the desk residents of Elliniki Dimokratia use for AADE tax return, Tax clearance, and EFKA contribution record. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "AADE tax return",
+          "description": "AADE tax return is a live service of Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is a live service of Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "EFKA contribution record",
+          "description": "EFKA contribution record is a live service of Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A AADE tax return file was sent back because the name on the form does not match the civil register used by Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance).",
+        "The receipt for Tax clearance is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts EFKA contribution record without travelling twice."
+      ],
+      "documentTips": [
+        "For AADE tax return, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tax clearance, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File AADE tax return",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εθνικής Οικονομίας και Οικονομικών (National Economy and Finance). Ask whether AADE tax return is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for AADE tax return with the name and date already held for Tax clearance."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about EFKA contribution record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Υπουργείο Εξωτερικών (Foreign Affairs)",
+      "description": "Υπουργείο Εξωτερικών (Foreign Affairs) is the desk residents of Elliniki Dimokratia use for Greek passport, Apostille, and Consular registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Greek passport",
+          "description": "Greek passport is a live service of Υπουργείο Εξωτερικών (Foreign Affairs). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Υπουργείο Εξωτερικών (Foreign Affairs). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is a live service of Υπουργείο Εξωτερικών (Foreign Affairs). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Greek passport file was sent back because the name on the form does not match the civil register used by Υπουργείο Εξωτερικών (Foreign Affairs).",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Consular registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Greek passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Greek passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εξωτερικών (Foreign Affairs). Ask whether Greek passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Greek passport with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Consular registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Υπουργείο Εθνικής Άμυνας (National Defence)",
+      "description": "Υπουργείο Εθνικής Άμυνας (National Defence) is the desk residents of Elliniki Dimokratia use for Military service record, Reserve status, and Exemption file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Military service record",
+          "description": "Military service record is a live service of Υπουργείο Εθνικής Άμυνας (National Defence). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reserve status",
+          "description": "Reserve status is a live service of Υπουργείο Εθνικής Άμυνας (National Defence). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Exemption file",
+          "description": "Exemption file is a live service of Υπουργείο Εθνικής Άμυνας (National Defence). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Military service record file was sent back because the name on the form does not match the civil register used by Υπουργείο Εθνικής Άμυνας (National Defence).",
+        "The receipt for Reserve status is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Exemption file without travelling twice."
+      ],
+      "documentTips": [
+        "For Military service record, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Reserve status, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service record",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εθνικής Άμυνας (National Defence). Ask whether Military service record is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Military service record with the name and date already held for Reserve status."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Exemption file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Υπουργείο Εσωτερικών (Interior)",
+      "description": "Υπουργείο Εσωτερικών (Interior) is the desk residents of Elliniki Dimokratia use for Civil-registry certificate, Municipal roll, and Local-election file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Civil-registry certificate",
+          "description": "Civil-registry certificate is a live service of Υπουργείο Εσωτερικών (Interior). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Municipal roll",
+          "description": "Municipal roll is a live service of Υπουργείο Εσωτερικών (Interior). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Local-election file",
+          "description": "Local-election file is a live service of Υπουργείο Εσωτερικών (Interior). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Civil-registry certificate file was sent back because the name on the form does not match the civil register used by Υπουργείο Εσωτερικών (Interior).",
+        "The receipt for Municipal roll is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Local-election file without travelling twice."
+      ],
+      "documentTips": [
+        "For Civil-registry certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Municipal roll, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil-registry certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εσωτερικών (Interior). Ask whether Civil-registry certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Civil-registry certificate with the name and date already held for Municipal roll."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Local-election file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports)",
+      "description": "Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports) is the desk residents of Elliniki Dimokratia use for School enrolment, Panhellenic examination entry, and Student housing grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is a live service of Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Panhellenic examination entry",
+          "description": "Panhellenic examination entry is a live service of Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Student housing grant",
+          "description": "Student housing grant is a live service of Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A School enrolment file was sent back because the name on the form does not match the civil register used by Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports).",
+        "The receipt for Panhellenic examination entry is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Student housing grant without travelling twice."
+      ],
+      "documentTips": [
+        "For School enrolment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Panhellenic examination entry, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού (Education, Religious Affairs and Sports). Ask whether School enrolment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for School enrolment with the name and date already held for Panhellenic examination entry."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Student housing grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Υπουργείο Υγείας (Health)",
+      "description": "Υπουργείο Υγείας (Health) is the desk residents of Elliniki Dimokratia use for AMKA health record, EOPYY referral, and Vaccination certificate. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "AMKA health record",
+          "description": "AMKA health record is a live service of Υπουργείο Υγείας (Health). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "EOPYY referral",
+          "description": "EOPYY referral is a live service of Υπουργείο Υγείας (Health). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is a live service of Υπουργείο Υγείας (Health). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A AMKA health record file was sent back because the name on the form does not match the civil register used by Υπουργείο Υγείας (Health).",
+        "The receipt for EOPYY referral is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Vaccination certificate without travelling twice."
+      ],
+      "documentTips": [
+        "For AMKA health record, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For EOPYY referral, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File AMKA health record",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Υγείας (Health). Ask whether AMKA health record is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for AMKA health record with the name and date already held for EOPYY referral."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Vaccination certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport)",
+      "description": "Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport) is the desk residents of Elliniki Dimokratia use for Driving licence, Vehicle papers, and Public-works tender. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Train",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is a live service of Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vehicle papers",
+          "description": "Vehicle papers is a live service of Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Public-works tender",
+          "description": "Public-works tender is a live service of Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Driving licence file was sent back because the name on the form does not match the civil register used by Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport).",
+        "The receipt for Vehicle papers is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Public-works tender without travelling twice."
+      ],
+      "documentTips": [
+        "For Driving licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vehicle papers, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Υποδομών και Μεταφορών (Infrastructure and Transport). Ask whether Driving licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Driving licence with the name and date already held for Vehicle papers."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Public-works tender."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy)",
+      "description": "Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy) is the desk residents of Elliniki Dimokratia use for Building identity, Energy connection, and Environmental approval. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Building identity",
+          "description": "Building identity is a live service of Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Energy connection",
+          "description": "Energy connection is a live service of Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Environmental approval",
+          "description": "Environmental approval is a live service of Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Building identity file was sent back because the name on the form does not match the civil register used by Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy).",
+        "The receipt for Energy connection is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Environmental approval without travelling twice."
+      ],
+      "documentTips": [
+        "For Building identity, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Energy connection, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building identity",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Περιβάλλοντος και Ενέργειας (Environment and Energy). Ask whether Building identity is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Building identity with the name and date already held for Energy connection."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Environmental approval."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "development",
+      "name": "Υπουργείο Ανάπτυξης (Development)",
+      "description": "Υπουργείο Ανάπτυξης (Development) is the desk residents of Elliniki Dimokratia use for GEMI company file, Investment incentive, and Consumer complaint. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "GEMI company file",
+          "description": "GEMI company file is a live service of Υπουργείο Ανάπτυξης (Development). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Investment incentive",
+          "description": "Investment incentive is a live service of Υπουργείο Ανάπτυξης (Development). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consumer complaint",
+          "description": "Consumer complaint is a live service of Υπουργείο Ανάπτυξης (Development). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A GEMI company file file was sent back because the name on the form does not match the civil register used by Υπουργείο Ανάπτυξης (Development).",
+        "The receipt for Investment incentive is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Consumer complaint without travelling twice."
+      ],
+      "documentTips": [
+        "For GEMI company file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Investment incentive, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File GEMI company file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Ανάπτυξης (Development). Ask whether GEMI company file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for GEMI company file with the name and date already held for Investment incentive."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Consumer complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security)",
+      "description": "Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security) is the desk residents of Elliniki Dimokratia use for EFKA insurance record, Unemployment benefit, and ERGANI labour filing. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "EFKA insurance record",
+          "description": "EFKA insurance record is a live service of Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Unemployment benefit",
+          "description": "Unemployment benefit is a live service of Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "ERGANI labour filing",
+          "description": "ERGANI labour filing is a live service of Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A EFKA insurance record file was sent back because the name on the form does not match the civil register used by Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security).",
+        "The receipt for Unemployment benefit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts ERGANI labour filing without travelling twice."
+      ],
+      "documentTips": [
+        "For EFKA insurance record, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Unemployment benefit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EFKA insurance record",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης (Labour and Social Security). Ask whether EFKA insurance record is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for EFKA insurance record with the name and date already held for Unemployment benefit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about ERGANI labour filing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "citizen",
+      "name": "Υπουργείο Προστασίας του Πολίτη (Citizen Protection)",
+      "description": "Υπουργείο Προστασίας του Πολίτη (Citizen Protection) is the desk residents of Elliniki Dimokratia use for Police report, Asylum-police certificate, and Identity card. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Police report",
+          "description": "Police report is a live service of Υπουργείο Προστασίας του Πολίτη (Citizen Protection). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Asylum-police certificate",
+          "description": "Asylum-police certificate is a live service of Υπουργείο Προστασίας του Πολίτη (Citizen Protection). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Identity card",
+          "description": "Identity card is a live service of Υπουργείο Προστασίας του Πολίτη (Citizen Protection). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Police report file was sent back because the name on the form does not match the civil register used by Υπουργείο Προστασίας του Πολίτη (Citizen Protection).",
+        "The receipt for Asylum-police certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Identity card without travelling twice."
+      ],
+      "documentTips": [
+        "For Police report, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Asylum-police certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police report",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Προστασίας του Πολίτη (Citizen Protection). Ask whether Police report is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Police report with the name and date already held for Asylum-police certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Identity card."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Υπουργείο Δικαιοσύνης (Justice)",
+      "description": "Υπουργείο Δικαιοσύνης (Justice) is the desk residents of Elliniki Dimokratia use for Criminal-record certificate, Legal-aid application, and Court extract. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Criminal-record certificate",
+          "description": "Criminal-record certificate is a live service of Υπουργείο Δικαιοσύνης (Justice). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legal-aid application",
+          "description": "Legal-aid application is a live service of Υπουργείο Δικαιοσύνης (Justice). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Court extract",
+          "description": "Court extract is a live service of Υπουργείο Δικαιοσύνης (Justice). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Criminal-record certificate file was sent back because the name on the form does not match the civil register used by Υπουργείο Δικαιοσύνης (Justice).",
+        "The receipt for Legal-aid application is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Court extract without travelling twice."
+      ],
+      "documentTips": [
+        "For Criminal-record certificate, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Legal-aid application, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal-record certificate",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Δικαιοσύνης (Justice). Ask whether Criminal-record certificate is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Criminal-record certificate with the name and date already held for Legal-aid application."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Court extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Υπουργείο Πολιτισμού (Culture)",
+      "description": "Υπουργείο Πολιτισμού (Culture) is the desk residents of Elliniki Dimokratia use for Heritage listing, Cultural grant, and Archaeological permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Heritage listing",
+          "description": "Heritage listing is a live service of Υπουργείο Πολιτισμού (Culture). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cultural grant",
+          "description": "Cultural grant is a live service of Υπουργείο Πολιτισμού (Culture). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Archaeological permit",
+          "description": "Archaeological permit is a live service of Υπουργείο Πολιτισμού (Culture). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Heritage listing file was sent back because the name on the form does not match the civil register used by Υπουργείο Πολιτισμού (Culture).",
+        "The receipt for Cultural grant is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Archaeological permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Heritage listing, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Cultural grant, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage listing",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Πολιτισμού (Culture). Ask whether Heritage listing is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Heritage listing with the name and date already held for Cultural grant."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Archaeological permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "migration",
+      "name": "Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum)",
+      "description": "Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum) is the desk residents of Elliniki Dimokratia use for Residence card, Asylum registration number, and Migration status. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Residence card",
+          "description": "Residence card is a live service of Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Asylum registration number",
+          "description": "Asylum registration number is a live service of Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Migration status",
+          "description": "Migration status is a live service of Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Residence card file was sent back because the name on the form does not match the civil register used by Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum).",
+        "The receipt for Asylum registration number is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Migration status without travelling twice."
+      ],
+      "documentTips": [
+        "For Residence card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Asylum registration number, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Residence card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Μετανάστευσης και Ασύλου (Migration and Asylum). Ask whether Residence card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Residence card with the name and date already held for Asylum registration number."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Migration status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "family",
+      "name": "Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family)",
+      "description": "Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family) is the desk residents of Elliniki Dimokratia use for Child benefit, Minimum guaranteed income, and Disability assessment. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "Child benefit",
+          "description": "Child benefit is a live service of Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Minimum guaranteed income",
+          "description": "Minimum guaranteed income is a live service of Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disability assessment",
+          "description": "Disability assessment is a live service of Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Child benefit file was sent back because the name on the form does not match the civil register used by Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family).",
+        "The receipt for Minimum guaranteed income is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Disability assessment without travelling twice."
+      ],
+      "documentTips": [
+        "For Child benefit, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Minimum guaranteed income, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Child benefit",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Κοινωνικής Συνοχής και Οικογένειας (Social Cohesion and the Family). Ask whether Child benefit is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Child benefit with the name and date already held for Minimum guaranteed income."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Disability assessment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rural",
+      "name": "Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food)",
+      "description": "Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food) is the desk residents of Elliniki Dimokratia use for OSDE farmer payment, Animal register, and Food-business licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "OSDE farmer payment",
+          "description": "OSDE farmer payment is a live service of Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Animal register",
+          "description": "Animal register is a live service of Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Food-business licence",
+          "description": "Food-business licence is a live service of Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A OSDE farmer payment file was sent back because the name on the form does not match the civil register used by Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food).",
+        "The receipt for Animal register is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Food-business licence without travelling twice."
+      ],
+      "documentTips": [
+        "For OSDE farmer payment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Animal register, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File OSDE farmer payment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Αγροτικής Ανάπτυξης και Τροφίμων (Rural Development and Food). Ask whether OSDE farmer payment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for OSDE farmer payment with the name and date already held for Animal register."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Food-business licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "maritime",
+      "name": "Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy)",
+      "description": "Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy) is the desk residents of Elliniki Dimokratia use for Seafarer book, Island-transport subsidy, and Port licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Anchor",
+      "services": [
+        {
+          "name": "Seafarer book",
+          "description": "Seafarer book is a live service of Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Island-transport subsidy",
+          "description": "Island-transport subsidy is a live service of Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Port licence",
+          "description": "Port licence is a live service of Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Seafarer book file was sent back because the name on the form does not match the civil register used by Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy).",
+        "The receipt for Island-transport subsidy is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Port licence without travelling twice."
+      ],
+      "documentTips": [
+        "For Seafarer book, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Island-transport subsidy, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Seafarer book",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Ναυτιλίας και Νησιωτικής Πολιτικής (Maritime Affairs and Insular Policy). Ask whether Seafarer book is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Seafarer book with the name and date already held for Island-transport subsidy."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Port licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Υπουργείο Τουρισμού (Tourism)",
+      "description": "Υπουργείο Τουρισμού (Tourism) is the desk residents of Elliniki Dimokratia use for Tourism licence, Hotel classification, and Short-term rental number. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Tourism licence",
+          "description": "Tourism licence is a live service of Υπουργείο Τουρισμού (Tourism). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is a live service of Υπουργείο Τουρισμού (Tourism). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Short-term rental number",
+          "description": "Short-term rental number is a live service of Υπουργείο Τουρισμού (Tourism). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Tourism licence file was sent back because the name on the form does not match the civil register used by Υπουργείο Τουρισμού (Tourism).",
+        "The receipt for Hotel classification is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Short-term rental number without travelling twice."
+      ],
+      "documentTips": [
+        "For Tourism licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Hotel classification, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tourism licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Τουρισμού (Tourism). Ask whether Tourism licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Tourism licence with the name and date already held for Hotel classification."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Short-term rental number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance)",
+      "description": "Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance) is the desk residents of Elliniki Dimokratia use for gov.gr digital document, Taxisnet credential, and Cadastre extract. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "gov.gr digital document",
+          "description": "gov.gr digital document is a live service of Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Taxisnet credential",
+          "description": "Taxisnet credential is a live service of Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Cadastre extract",
+          "description": "Cadastre extract is a live service of Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A gov.gr digital document file was sent back because the name on the form does not match the civil register used by Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance).",
+        "The receipt for Taxisnet credential is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Cadastre extract without travelling twice."
+      ],
+      "documentTips": [
+        "For gov.gr digital document, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Taxisnet credential, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File gov.gr digital document",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Ψηφιακής Διακυβέρνησης (Digital Governance). Ask whether gov.gr digital document is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for gov.gr digital document with the name and date already held for Taxisnet credential."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Cadastre extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "climate",
+      "name": "Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection)",
+      "description": "Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection) is the desk residents of Elliniki Dimokratia use for 112 alert, Fire-risk notice, and Disaster compensation file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "112 alert",
+          "description": "112 alert is a live service of Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Fire-risk notice",
+          "description": "Fire-risk notice is a live service of Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Disaster compensation file",
+          "description": "Disaster compensation file is a live service of Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection). The counter in Elliniki Dimokratia records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A 112 alert file was sent back because the name on the form does not match the civil register used by Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection).",
+        "The receipt for Fire-risk notice is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Disaster compensation file without travelling twice."
+      ],
+      "documentTips": [
+        "For 112 alert, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Fire-risk notice, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File 112 alert",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Υπουργείο Κλιματικής Κρίσης και Πολιτικής Προστασίας (Climate Crisis and Civil Protection). Ask whether 112 alert is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for 112 alert with the name and date already held for Fire-risk notice."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Disaster compensation file."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
